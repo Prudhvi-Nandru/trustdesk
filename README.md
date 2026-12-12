@@ -77,12 +77,17 @@ All routes are under `/api/v1`; all except login require a bearer token. See [AP
 
 The provider adapter isolates model calls. Retrieval uses ranked lexical search over stored policy documents and excludes `KB-ADVERSARIAL-001`. Deterministic rules constrain ticket classification, dates, recommended actions, and customer-facing draft fallbacks. The catalog defines required action fields and category restrictions. The two enabled sensitive actions require human approval before execution; the remaining catalog entries are visible but are not executable in this demo.
 
-## Known limitations and deliverables
+## Known limitations
 
 - Tool execution records a simulated mock-world result; it does not connect to a commerce provider.
 - This demo is not production certified. Before production, add robust role-based access control, managed secrets, provider retries and rate limits, retention controls, and monitoring.
-- A public link to the learner's own GitHub repository and a recorded explainer video are submission deliverables; neither is created by this local project checkout. Follow `docs/DEMO_SCRIPT.md` to record the required workflow.
 - Evaluation output is a deterministic smoke report against the supplied capstone cases, not an independent quality audit.
+
+## Submission
+
+- GitHub repository: [Prudhvi-Nandru/trustdesk](https://github.com/Prudhvi-Nandru/trustdesk)
+- Explainer video: [TrustDesk-Explainer.mp4](frontend/src/media/TrustDesk-Explainer.mp4) (2:42).
+- Demo shot list: [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md).
 
 ## Useful commands
 
